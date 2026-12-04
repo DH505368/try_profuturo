@@ -2,6 +2,7 @@
 
 ## Participante
 
+Nombre del participante: Heidi Fabián Martínez 
 Nombre del participante: Alexis 
 
 ## Reglas
