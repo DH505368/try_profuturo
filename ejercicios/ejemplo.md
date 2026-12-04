@@ -1,9 +1,7 @@
-## holaaaa soy rouseee
+# Hola
 
-## esto es entretenido git
+## Intento aprender github
 
-## holiws
+Soy medio lento xD
 
-
-
-ora
+Me llamo Braulio César Nava Zamora
