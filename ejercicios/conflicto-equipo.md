@@ -2,8 +2,8 @@
 
 ## Participante
 
-Nombre del participante: PEPE
-Nombre del participante: Diego Hernandez
+Nombre del participante: Heidi Fabián Martínez 
+Nombre del participante: Alexis 
 
 ## Reglas
 
